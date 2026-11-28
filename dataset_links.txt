@@ -1,0 +1,11 @@
+Dataset links for Deep Learning assignment
+
+1. Emotion (CARER) Dataset
+https://huggingface.co/datasets/dair-ai/emotion
+
+
+2. GloVe Twitter Pre-trained Word Embeddings (100-dimensional)
+
+https://nlp.stanford.edu/projects/glove/
+
+
